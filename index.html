@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Гараж 77 — Городской автосервис полного цикла</title>
+  <meta name="description" content="Автосервис Гараж 77: ТО, компьютерная диагностика, шиномонтаж, ремонт тормозов, кузовные работы и автоэлектрика. Гарантия до 2 лет.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="logo" aria-label="Гараж 77 — на главную">
+        <span class="logo-mark" aria-hidden="true">77</span>
+        <span class="logo-text">
+          <strong>Гараж 77</strong>
+          <small>Автосервис</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Основная навигация">
+        <ul class="nav-list">
+          <li><a href="#services">Услуги</a></li>
+          <li><a href="#advantages">Преимущества</a></li>
+          <li><a href="#prices">Цены</a></li>
+          <li><a href="#reviews">Отзывы</a></li>
+          <li><a href="#contacts">Контакты</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:+74957704411" class="header-phone">+7 (495) 770-44-11</a>
+        <a href="#booking" class="btn btn-primary btn-sm">Записаться</a>
+        <button
+          type="button"
+          class="burger-btn"
+          id="burger-btn"
+          aria-label="Открыть меню"
+          aria-expanded="false"
+          aria-controls="main-nav"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-label">Городской техцентр • Работаем с 2014 года</div>
+          <h1>Честный ремонт и обслуживание автомобилей без навязанных услуг</h1>
+          <p class="hero-subtitle">
+            Проводим точную диагностику при вас, согласуем смету до начала работ и даём письменную гарантию до 24 месяцев. Принимаем легковые авто и коммерческий транспорт.
+          </p>
+          <div class="hero-cta">
+            <a href="#booking" class="btn btn-primary">Записаться на сервис</a>
+            <a href="#prices" class="btn btn-outline">Смотреть прайс</a>
+          </div>
+          <dl class="hero-stats">
+            <div class="stat-item">
+              <dt>11 лет</dt>
+              <dd>средний стаж мастеров</dd>
+            </div>
+            <div class="stat-item">
+              <dt>2 года</dt>
+              <dd>гарантия на работы и узлы</dd>
+            </div>
+            <div class="stat-item">
+              <dt>от 40 мин</dt>
+              <dd>базовое ТО и диагностика</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-visual" aria-label="Техническая сводка сервиса">
+          <div class="workshop-card">
+            <div class="workshop-card-head">
+              <span class="badge-live">Посты свободны</span>
+              <span class="card-code">БОКС №1–6</span>
+            </div>
+            <div class="workshop-status">
+              <div class="boxes-grid" role="group" aria-label="Выбор бокса для записи">
+                <button type="button" class="box-card is-free" data-box="1">
+                  <span class="box-top">
+                    <span class="box-num">Бокс 1</span>
+                    <span class="box-dot" aria-hidden="true"></span>
+                  </span>
+                  <span class="box-state">Свободен</span>
+                </button>
+                <button type="button" class="box-card is-free" data-box="2">
+                  <span class="box-top">
+                    <span class="box-num">Бокс 2</span>
+                    <span class="box-dot" aria-hidden="true"></span>
+                  </span>
+                  <span class="box-state">Свободен</span>
+                </button>
+                <button type="button" class="box-card is-free" data-box="3">
+                  <span class="box-top">
+                    <span class="box-num">Бокс 3</span>
+                    <span class="box-dot" aria-hidden="true"></span>
+                  </span>
+                  <span class="box-state">Свободен</span>
+                </button>
+                <button type="button" class="box-card is-free" data-box="4">
+                  <span class="box-top">
+                    <span class="box-num">Бокс 4</span>
+                    <span class="box-dot" aria-hidden="true"></span>
+                  </span>
+                  <span class="box-state">Свободен</span>
+                </button>
+                <div class="box-card is-busy" aria-disabled="true">
+                  <span class="box-top">
+                    <span class="box-num">Бокс 5</span>
+                    <span class="box-eta">14:30</span>
+                  </span>
+                  <span class="box-state">Освободится в 14:30</span>
+                  <span class="box-progress" aria-hidden="true"><span style="width: 72%"></span></span>
+                </div>
+                <div class="box-card is-busy" aria-disabled="true">
+                  <span class="box-top">
+                    <span class="box-num">Бокс 6</span>
+                    <span class="box-eta">15:15</span>
+                  </span>
+                  <span class="box-state">Освободится в 15:15</span>
+                  <span class="box-progress" aria-hidden="true"><span style="width: 48%"></span></span>
+                </div>
+              </div>
+
+              <p class="boxes-hint">Нажмите на свободный бокс для записи</p>
+            </div>
+            <ul class="workshop-specs">
+              <li>
+                <span>Подъёмники</span>
+                <strong>6 постов до 5 т</strong>
+              </li>
+              <li>
+                <span>Запчасти</span>
+                <strong>Оригинал и проверенные аналоги в наличии</strong>
+              </li>
+              <li>
+                <span>Оплата</span>
+                <strong>Наличные, карта, безнал с НДС</strong>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section section-light" id="services">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Основные направления</span>
+          <h2>Услуги автосервиса</h2>
+          <p class="section-desc">Фиксируем стоимость до начала ремонта. Запчасти можно привезти свои или заказать через наш склад по дилерским ценам.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal" data-service-key="oil">
+            <div class="service-icon icon-oil" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <g class="oil-drop">
+                  <path d="M12 2.5C12 2.5 6 9.5 6 14a6 6 0 0 0 12 0c0-4.5-6-11.5-6-11.5Z"/>
+                  <path d="M9.5 14.5a2.5 2.5 0 0 0 2.5 2.5"/>
+                </g>
+                <ellipse class="oil-ripple" cx="12" cy="20.5" rx="6" ry="1.6"/>
+              </svg>
+            </div>
+            <h3>Замена масла и ТО</h3>
+            <p>Замена моторного масла, фильтров ДВС и салона, проверка жидкостей и ходовой части по регламенту.</p>
+            <div class="service-footer">
+              <span class="price-tag">от 1 200 ₽</span>
+              <a href="#booking" class="service-link">Записаться</a>
+            </div>
+          </article>
+
+          <article class="service-card reveal" data-service-key="diag">
+            <div class="service-icon icon-diag" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="12" rx="2"/>
+                <path d="M7 20h10M12 16v4"/>
+                <path class="diag-pulse" d="M6.5 10h2.5l1.5-2.5L12.5 12l1.5-2H17.5"/>
+                <line class="diag-beam" x1="5" y1="6.5" x2="19" y2="6.5"/>
+              </svg>
+            </div>
+            <h3>Компьютерная диагностика</h3>
+            <p>Чтение и расшифровка ошибок ЭБУ, проверка датчиков, топливных коррекций, АКПП и систем безопасности.</p>
+            <div class="service-footer">
+              <span class="price-tag">от 1 500 ₽</span>
+              <a href="#booking" class="service-link">Записаться</a>
+            </div>
+          </article>
+
+          <article class="service-card reveal" data-service-key="tires">
+            <div class="service-icon icon-tire" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <g class="tire-wheel">
+                  <circle cx="12" cy="12" r="9"/>
+                  <circle cx="12" cy="12" r="3.5"/>
+                  <path d="M12 3v5.5M12 15.5V21M3 12h5.5M15.5 12H21"/>
+                </g>
+              </svg>
+            </div>
+            <h3>Шиномонтаж</h3>
+            <p>Сезонная переобувка R13–R22, балансировка на лазерном стенде, ремонт боковых порезов и правка дисков.</p>
+            <div class="service-footer">
+              <span class="price-tag">от 2 200 ₽</span>
+              <a href="#booking" class="service-link">Записаться</a>
+            </div>
+          </article>
+
+          <article class="service-card reveal" data-service-key="brakes">
+            <div class="service-icon icon-brake" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <g class="brake-rotor">
+                  <circle cx="12" cy="12" r="8"/>
+                  <circle cx="12" cy="12" r="3"/>
+                  <circle cx="12" cy="6.8" r="0.7" fill="currentColor"/>
+                  <circle cx="17.2" cy="12" r="0.7" fill="currentColor"/>
+                  <circle cx="12" cy="17.2" r="0.7" fill="currentColor"/>
+                  <circle cx="6.8" cy="12" r="0.7" fill="currentColor"/>
+                </g>
+                <path class="brake-caliper" d="M18.2 5.8A9 9 0 0 1 21 12"/>
+              </svg>
+            </div>
+            <h3>Тормозная система</h3>
+            <p>Замена колодок и дисков, обслуживание суппортов, прокачка контура и замена тормозной жидкости.</p>
+            <div class="service-footer">
+              <span class="price-tag">от 1 800 ₽</span>
+              <a href="#booking" class="service-link">Записаться</a>
+            </div>
+          </article>
+
+          <article class="service-card reveal" data-service-key="body">
+            <div class="service-icon icon-body" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 16l3-7h10l3 7"/>
+                <path d="M3 16h18v3H3z"/>
+                <path d="M8 9l1.5-3h5L16 9"/>
+                <path class="body-dent" d="M8.5 13.2h7"/>
+                <path class="body-spark s1" d="M17.5 6.5l1.5-1.5M18.5 8.5h2"/>
+              </svg>
+            </div>
+            <h3>Кузовной ремонт</h3>
+            <p>Устранение вмятин, стапельные работы, локальная и полная окраска в камере с подбором оттенка спектрофотометром.</p>
+            <div class="service-footer">
+              <span class="price-tag">от 6 500 ₽</span>
+              <a href="#booking" class="service-link">Записаться</a>
+            </div>
+          </article>
+
+          <article class="service-card reveal" data-service-key="electric">
+            <div class="service-icon icon-electric" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path class="electric-bolt" d="M13 2L4 14h7l-1 8 9-12h-7l1-8z"/>
+              </svg>
+            </div>
+            <h3>Автоэлектрика</h3>
+            <p>Поиск утечек тока, ремонт проводки и генераторов, замена стартеров, установка дополнительного оборудования.</p>
+            <div class="service-footer">
+              <span class="price-tag">от 2 000 ₽</span>
+              <a href="#booking" class="service-link">Записаться</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Advantages -->
+    <section class="section section-dark" id="advantages">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Почему выбирают нас</span>
+          <h2>Порядок в боксе и прозрачная смета</h2>
+        </div>
+
+        <div class="advantages-grid">
+          <div class="adv-card reveal">
+            <div class="adv-num" aria-label="01">
+              <span class="adv-digit-static">0</span><span class="adv-digit-reel" aria-hidden="true"><span class="adv-digit-track"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>1</span></span></span>
+            </div>
+            <h3>Дилерское оборудование</h3>
+            <p>Стенд сход-развала Hunter 3D, сканеры Bosch и Launch, профессиональный динамометрический инструмент для точной затяжки.</p>
+          </div>
+          <div class="adv-card reveal">
+            <div class="adv-num" aria-label="02">
+              <span class="adv-digit-static">0</span><span class="adv-digit-reel" aria-hidden="true"><span class="adv-digit-track"><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>2</span></span></span>
+            </div>
+            <h3>Гарантия до 2 лет</h3>
+            <p>Оформляем заказ-наряд с перечнем работ и деталей. На все слесарные работы действует гарантия до 24 месяцев или 30 000 км.</p>
+          </div>
+          <div class="adv-card reveal">
+            <div class="adv-num" aria-label="03">
+              <span class="adv-digit-static">0</span><span class="adv-digit-reel" aria-hidden="true"><span class="adv-digit-track"><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>3</span></span></span>
+            </div>
+            <h3>Опытные мастера</h3>
+            <p>Узкая специализация: моторист, диагност-электрик, ходовик и маляр не подменяют друг друга, а отвечают за свой профиль.</p>
+          </div>
+          <div class="adv-card reveal">
+            <div class="adv-num" aria-label="04">
+              <span class="adv-digit-static">0</span><span class="adv-digit-reel" aria-hidden="true"><span class="adv-digit-track"><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>4</span></span></span>
+            </div>
+            <h3>Точные сроки</h3>
+            <p>90% типовых работ выполняем в день обращения. Если требуется заказ редкой детали — сразу называем реальный срок поставки.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Prices -->
+    <section class="section section-light" id="prices">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Прозрачный расчёт</span>
+          <h2>Прайс на популярные работы</h2>
+          <p class="section-desc">Указана стоимость работ без учёта расходников. Точную сумму называем после осмотра автомобиля.</p>
+        </div>
+
+        <div class="price-tabs" role="tablist" aria-label="Фильтр услуг по категориям">
+          <button type="button" class="price-tab is-active" data-filter="all" role="tab" aria-selected="true">Все</button>
+          <button type="button" class="price-tab" data-filter="oil" role="tab" aria-selected="false">ТО и масло</button>
+          <button type="button" class="price-tab" data-filter="diag" role="tab" aria-selected="false">Диагностика</button>
+          <button type="button" class="price-tab" data-filter="brakes" role="tab" aria-selected="false">Тормоза</button>
+          <button type="button" class="price-tab" data-filter="tires" role="tab" aria-selected="false">Шиномонтаж</button>
+          <button type="button" class="price-tab" data-filter="body" role="tab" aria-selected="false">Кузов</button>
+        </div>
+
+        <div class="calc-list reveal" id="price-calculator">
+          <label class="calc-row" data-category="oil" data-price="1200" data-time="40" data-title="Замена масла в ДВС и масляного фильтра">
+            <input type="checkbox" class="calc-checkbox">
+            <span class="calc-check-ui" aria-hidden="true"></span>
+            <span class="calc-name">Замена масла в ДВС и масляного фильтра</span>
+            <span class="calc-time-wrap">
+              <span class="calc-time">40 мин</span>
+              <span class="calc-bar" style="--bar-w: 24%" aria-hidden="true"><span class="calc-bar-layer calc-bar-orange"></span><span class="calc-bar-layer calc-bar-black"></span></span>
+            </span>
+            <span class="calc-price">от 1 200 ₽</span>
+          </label>
+
+          <label class="calc-row" data-category="diag" data-price="1000" data-time="30" data-title="Комплексная диагностика ходовой части (по 42 пунктам)">
+            <input type="checkbox" class="calc-checkbox">
+            <span class="calc-check-ui" aria-hidden="true"></span>
+            <span class="calc-name">Комплексная диагностика ходовой части (по 42 пунктам)</span>
+            <span class="calc-time-wrap">
+              <span class="calc-time">30 мин</span>
+              <span class="calc-bar" style="--bar-w: 18%" aria-hidden="true"><span class="calc-bar-layer calc-bar-orange"></span><span class="calc-bar-layer calc-bar-black"></span></span>
+            </span>
+            <span class="calc-price">1 000 ₽</span>
+          </label>
+
+          <label class="calc-row" data-category="diag" data-price="1500" data-time="45" data-title="Компьютерная диагностика всех электронных блоков">
+            <input type="checkbox" class="calc-checkbox">
+            <span class="calc-check-ui" aria-hidden="true"></span>
+            <span class="calc-name">Компьютерная диагностика всех электронных блоков</span>
+            <span class="calc-time-wrap">
+              <span class="calc-time">45 мин</span>
+              <span class="calc-bar" style="--bar-w: 28%" aria-hidden="true"><span class="calc-bar-layer calc-bar-orange"></span><span class="calc-bar-layer calc-bar-black"></span></span>
+            </span>
+            <span class="calc-price">1 500 ₽</span>
+          </label>
+
+          <label class="calc-row" data-category="brakes" data-price="1800" data-time="50" data-title="Замена передних тормозных колодок">
+            <input type="checkbox" class="calc-checkbox">
+            <span class="calc-check-ui" aria-hidden="true"></span>
+            <span class="calc-name">Замена передних тормозных колодок</span>
+            <span class="calc-time-wrap">
+              <span class="calc-time">50 мин</span>
+              <span class="calc-bar" style="--bar-w: 32%" aria-hidden="true"><span class="calc-bar-layer calc-bar-orange"></span><span class="calc-bar-layer calc-bar-black"></span></span>
+            </span>
+            <span class="calc-price">от 1 800 ₽</span>
+          </label>
+
+          <label class="calc-row" data-category="brakes" data-price="3200" data-time="90" data-title="Замена тормозных дисков и колодок (одна ось)">
+            <input type="checkbox" class="calc-checkbox">
+            <span class="calc-check-ui" aria-hidden="true"></span>
+            <span class="calc-name">Замена тормозных дисков и колодок (одна ось)</span>
+            <span class="calc-time-wrap">
+              <span class="calc-time">1,5 ч</span>
+              <span class="calc-bar" style="--bar-w: 50%" aria-hidden="true"><span class="calc-bar-layer calc-bar-orange"></span><span class="calc-bar-layer calc-bar-black"></span></span>
+            </span>
+            <span class="calc-price">от 3 200 ₽</span>
+          </label>
+
+          <label class="calc-row" data-category="tires" data-price="2800" data-time="45" data-title="Сезонный шиномонтаж с балансировкой (R16–R18)">
+            <input type="checkbox" class="calc-checkbox">
+            <span class="calc-check-ui" aria-hidden="true"></span>
+            <span class="calc-name">Сезонный шиномонтаж с балансировкой (R16–R18)</span>
+            <span class="calc-time-wrap">
+              <span class="calc-time">45 мин</span>
+              <span class="calc-bar" style="--bar-w: 28%" aria-hidden="true"><span class="calc-bar-layer calc-bar-orange"></span><span class="calc-bar-layer calc-bar-black"></span></span>
+            </span>
+            <span class="calc-price">от 2 800 ₽</span>
+          </label>
+
+          <label class="calc-row" data-category="tires" data-price="2600" data-time="60" data-title="Регулировка углов установки колёс (сход-развал 3D)">
+            <input type="checkbox" class="calc-checkbox">
+            <span class="calc-check-ui" aria-hidden="true"></span>
+            <span class="calc-name">Регулировка углов установки колёс (сход-развал 3D)</span>
+            <span class="calc-time-wrap">
+              <span class="calc-time">1 ч</span>
+              <span class="calc-bar" style="--bar-w: 38%" aria-hidden="true"><span class="calc-bar-layer calc-bar-orange"></span><span class="calc-bar-layer calc-bar-black"></span></span>
+            </span>
+            <span class="calc-price">от 2 600 ₽</span>
+          </label>
+
+          <label class="calc-row" data-category="oil" data-price="7500" data-time="210" data-title="Замена комплекта ГРМ (ремень / ролики)">
+            <input type="checkbox" class="calc-checkbox">
+            <span class="calc-check-ui" aria-hidden="true"></span>
+            <span class="calc-name">Замена комплекта ГРМ (ремень / ролики)</span>
+            <span class="calc-time-wrap">
+              <span class="calc-time">от 3,5 ч</span>
+              <span class="calc-bar" style="--bar-w: 85%" aria-hidden="true"><span class="calc-bar-layer calc-bar-orange"></span><span class="calc-bar-layer calc-bar-black"></span></span>
+            </span>
+            <span class="calc-price">от 7 500 ₽</span>
+          </label>
+
+          <label class="calc-row" data-category="body" data-price="8500" data-time="0" data-days="1–2 дня" data-title="Локальная покраска элемента кузова с материалами">
+            <input type="checkbox" class="calc-checkbox">
+            <span class="calc-check-ui" aria-hidden="true"></span>
+            <span class="calc-name">Локальная покраска элемента кузова с материалами</span>
+            <span class="calc-time-wrap">
+              <span class="calc-time">1–2 дня</span>
+              <span class="calc-bar" style="--bar-w: 100%" aria-hidden="true"><span class="calc-bar-layer calc-bar-orange"></span><span class="calc-bar-layer calc-bar-black"></span></span>
+            </span>
+            <span class="calc-price">от 8 500 ₽</span>
+          </label>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reviews -->
+    <section class="section section-dark" id="reviews">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Обратная связь</span>
+          <h2>Отзывы клиентов</h2>
+        </div>
+
+        <div class="reviews-viewport" id="reviews-viewport">
+          <div class="reviews-track" id="reviews-track">
+            <article class="review-card reveal">
+              <div class="review-top">
+                <div>
+                  <strong>Алексей Воронцов</strong>
+                  <span>Skoda Octavia A7</span>
+                </div>
+                <span class="review-date">Ноябрь 2026</span>
+              </div>
+              <p>Приехал со стуком в передней подвеске. Мастер поднял машину при мне, показал люфт шаровой и сайлентблок, ничего лишнего не приписали. Поменяли за два часа, сразу сделали сход-развал.</p>
+            </article>
+
+            <article class="review-card reveal">
+              <div class="review-top">
+                <div>
+                  <strong>Дмитрий Кузнецов</strong>
+                  <span>Kia Sportage</span>
+                </div>
+                <span class="review-date">Октябрь 2026</span>
+              </div>
+              <p>Загорелся Check, в другом сервисе предлагали сразу менять катализатор. Здесь диагност проверил проводку лямбда-зонда — нашли окисленный разъём. Починили за полтора часа за вменяемые деньги.</p>
+            </article>
+
+            <article class="review-card reveal">
+              <div class="review-top">
+                <div>
+                  <strong>Марина Соколова</strong>
+                  <span>Volkswagen Tiguan</span>
+                </div>
+                <span class="review-date">Октябрь 2026</span>
+              </div>
+              <p>Делала плановое ТО и переобувку. Записалась на утро, приняли точно по времени. Старые фильтры положили в багажник, дали подробный лист осмотра на будущее. Чисто, спокойно, без навязывания.</p>
+            </article>
+
+            <article class="review-card reveal">
+              <div class="review-top">
+                <div>
+                  <strong>Сергей Лебедев</strong>
+                  <span>Toyota Camry V70</span>
+                </div>
+                <span class="review-date">Сентябрь 2026</span>
+              </div>
+              <p>Убирали притёртость на заднем крыле и бампере. В цвет попали идеально, перехода под разным углом не видно. По срокам уложились ровно в два дня, как и обещали при приёмке.</p>
+            </article>
+
+            <article class="review-card reveal">
+              <div class="review-top">
+                <div>
+                  <strong>Игорь Мельников</strong>
+                  <span>Mazda CX-5</span>
+                </div>
+                <span class="review-date">Сентябрь 2026</span>
+              </div>
+              <p>Менял передние диски и колодки плюс обслужили направляющие суппортов. Тормоза стали мягкие и предсказуемые, биение на руле пропало полностью. Заказ-наряд с гарантией выдали сразу.</p>
+            </article>
+
+            <article class="review-card reveal">
+              <div class="review-top">
+                <div>
+                  <strong>Елена Морозова</strong>
+                  <span>Hyundai Solaris</span>
+                </div>
+                <span class="review-date">Август 2026</span>
+              </div>
+              <p>Машина перестала заводиться с утра, привезла на эвакуаторе. Электрик за час нашёл обрыв питания бензонасоса, всё перепаяли и заизолировали по уму. Езжу уже четвёртый месяц без проблем.</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="reviews-controls">
+          <div class="star-gear-stage">
+            <div class="star-gear-shadow" aria-hidden="true"></div>
+            <div
+              class="star-gear-wrap"
+              id="reviews-wheel"
+              role="slider"
+              tabindex="0"
+              aria-label="Крутите 3D-звёздочку для переключения отзывов"
+              aria-valuemin="1"
+              aria-valuemax="3"
+              aria-valuenow="1"
+            >
+              <canvas class="star-gear-canvas" id="reviews-star-canvas" width="340" height="270"></canvas>
+            </div>
+            <span class="wheel-hint">Покрутите звёздочку мышкой или свайпните отзывы</span>
+          </div>
+
+          <div class="reviews-nav">
+            <button type="button" class="reviews-arrow" id="reviews-prev" aria-label="Предыдущие отзывы">‹</button>
+            <div class="reviews-dots" id="reviews-dots" role="tablist" aria-label="Страницы отзывов"></div>
+            <span class="reviews-counter" id="reviews-counter">1 / 3</span>
+            <button type="button" class="reviews-arrow" id="reviews-next" aria-label="Следующие отзывы">›</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section-light" id="faq">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Частые вопросы</span>
+          <h2>Ответы перед визитом</h2>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item active open">
+            <button type="button" class="faq-question" aria-expanded="true">
+              <span>Можно ли приехать со своими запчастями?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-answer">
+              <p>Да, вы можете привезти свои запчасти и расходники. В этом случае гарантия распространяется на выполненные работы. Если детали заказываются через наш склад, гарантия действует и на работу, и на саму запчасть.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Можно ли присутствовать в ремзоне во время ремонта?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-answer">
+              <p>Да, после короткого инструктажа по технике безопасности вы можете находиться рядом с автомобилем во время диагностики или ремонта, либо наблюдать за боксом из клиентской зоны.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Слетит ли дилерская гарантия при прохождении ТО у вас?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-answer">
+              <p>Нет. Мы сертифицированный автосервис и выполняем регламентное ТО с использованием оригинальных или одобренных производителем расходников, выдавая полный комплект закрывающих документов.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Как фиксируется итоговая стоимость ремонта?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-answer">
+              <p>После диагностики мастер составляет заказ-наряд с точными ценами на работы и детали. Мы начинаем ремонт только после вашего подтверждения. Сумма в процессе не меняется без предварительного согласования.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Работаете ли вы с юридическими лицами и автопарками?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-answer">
+              <p>Да, обслуживаем корпоративные автопарки по договору с оплатой по безналичному расчёту с НДС, приоритетной записью и отсрочкой платежа.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacts & Booking -->
+    <section class="section section-dark" id="contacts">
+      <div class="container contacts-grid" id="booking">
+        <div class="contacts-info">
+          <span class="section-kicker">Контакты и запись</span>
+          <h2>Приезжайте в «Гараж 77»</h2>
+          <p class="contacts-lead">Оставьте заявку на удобную дату — перезвоним в течение 10 минут, уточним детали и забронируем подъёмник.</p>
+
+          <dl class="contact-list">
+            <div>
+              <dt>Адрес</dt>
+              <dd>г. Москва, ул. Промышленная, д. 14, стр. 2 (въезд со стороны КПП №1)</dd>
+            </div>
+            <div>
+              <dt>Телефон</dt>
+              <dd><a href="tel:+74957704411">+7 (495) 770-44-11</a></dd>
+            </div>
+            <div>
+              <dt>Часы работы</dt>
+              <dd>Ежедневно с 09:00 до 21:00, без выходных</dd>
+            </div>
+            <div>
+              <dt>Почта</dt>
+              <dd><a href="mailto:service@garage77.ru">service@garage77.ru</a></dd>
+            </div>
+          </dl>
+        </div>
+
+        <form class="booking-form" id="booking-form" data-form="booking" novalidate>
+          <h3>Запись на обслуживание</h3>
+
+          <div class="form-group">
+            <label for="client-name">Ваше имя</label>
+            <input
+              type="text"
+              id="client-name"
+              name="name"
+              placeholder="Например, Алексей"
+              data-validate="name"
+              required
+            >
+            <span class="form-error" data-error-for="name"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="client-phone">Телефон</label>
+            <input
+              type="tel"
+              id="client-phone"
+              name="phone"
+              placeholder="+7 (___) ___-__-__"
+              data-validate="phone"
+              required
+            >
+            <span class="form-error" data-error-for="phone"></span>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="client-service">Услуга</label>
+              <select id="client-service" name="service" data-validate="service" required>
+                <option value="">Выберите услугу</option>
+                <option value="oil">Замена масла и ТО</option>
+                <option value="diag">Компьютерная диагностика</option>
+                <option value="tires">Шиномонтаж</option>
+                <option value="brakes">Тормозная система</option>
+                <option value="body">Кузовной ремонт</option>
+                <option value="electric">Автоэлектрика</option>
+                <option value="other">Другое / консультация</option>
+              </select>
+              <span class="form-error" data-error-for="service"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="client-date">Желаемая дата</label>
+              <input
+                type="date"
+                id="client-date"
+                name="date"
+                data-validate="date"
+                required
+              >
+              <span class="form-error" data-error-for="date"></span>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="client-box">Выбранный бокс</label>
+            <select id="client-box" name="box">
+              <option value="">Любой свободный бокс</option>
+              <option value="1">Бокс №1 (свободен)</option>
+              <option value="2">Бокс №2 (свободен)</option>
+              <option value="3">Бокс №3 (свободен)</option>
+              <option value="4">Бокс №4 (свободен)</option>
+            </select>
+          </div>
+
+          <div class="form-group" id="estimate-summary-group" hidden>
+            <label for="client-estimate">Выбранные работы из сметы</label>
+            <input type="text" id="client-estimate" name="estimate" readonly>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full">Отправить заявку</button>
+          <p class="form-note">Нажимая кнопку, вы соглашаетесь на обработку контактных данных для записи в автосервис.</p>
+          <div class="form-status" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>Гараж 77</strong>
+        <span>© 2014–2026. Городской автосервис.</span>
+      </div>
+      <nav class="footer-nav" aria-label="Навигация в подвале">
+        <a href="#services">Услуги</a>
+        <a href="#advantages">Преимущества</a>
+        <a href="#prices">Цены</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <a href="#top" class="footer-up">Наверх</a>
+    </div>
+  </footer>
+
+  <div class="estimate-bar" id="estimate-bar" aria-live="polite">
+    <div class="container estimate-bar-inner">
+      <div class="estimate-info" id="estimate-text">Выбрано: 0 услуг</div>
+      <div class="estimate-actions">
+        <button type="button" class="btn btn-outline btn-sm" id="estimate-clear">Сбросить</button>
+        <button type="button" class="btn btn-primary btn-sm" id="estimate-book">Записаться</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
